@@ -1,0 +1,53 @@
+
+
+/*  tipografia color y fondo */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ecdd86;
+  color: #222;
+  
+}
+
+/* tipografía y centrado */
+h1 {
+    color: #0b63d6;
+    background-color: yellow;
+  font-size: 2rem;
+  margin: 0 0 12px;
+  text-align: center;
+  letter-spacing: 0.6px;
+}
+
+/* 4) Imagen  tamaño , borde redondo , sombra */
+img.profile {
+  display: block;
+  margin: 0 auto 16px;
+  width: 220px;
+  height: auto;
+  border-radius: 100%;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+  border: 3px solid #f0f0f2;
+}
+
+/* 5) espaciado y color */
+h2 {
+  font-size: 1.05rem;
+  margin-top: 18px;
+  color: #333;
+}
+
+
+/* apariencia y efecto hover */
+a {
+  color: #0b63d6;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/*  centrado */
+.contact {
+  text-align: center;
+  margin-top: 22px;
+}
